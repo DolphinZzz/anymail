@@ -1,4 +1,4 @@
-name = "anymail"
+name = "codeteam"
 main = "src/index.ts"
 compatibility_date = "2025-05-05"
 preview_urls = false
